@@ -32,19 +32,7 @@
   {
     "id": "mtDevops.catalog.ruff_fmt",
     "command": "ruff-fmt",
-    "description": "Dev: Python - Format Python files and imports using Ruff (recursive)",
-    "category": "Development & Build Tools"
-  },
-  {
-    "id": "mtDevops.catalog.sh_fmt_all",
-    "command": "sh-fmt-all",
-    "description": "Dev: Shell - Format all shell scripts in current directory (recursive)",
-    "category": "Development & Build Tools"
-  },
-  {
-    "id": "mtDevops.catalog.shfmtlw",
-    "command": "shfmtlw",
-    "description": "Dev: Shell - Format all shell scripts in current directory (recursive) (Alias)",
+    "description": "Dev: Python - Format Python files and imports using Ruff (recursive, rewrites files; see ruff-check)",
     "category": "Development & Build Tools"
   },
   {
@@ -105,12 +93,6 @@
     "id": "mtDevops.catalog.gcl_ps_topics",
     "command": "gcl-ps-topics",
     "description": "GCP: PubSub - List topics",
-    "category": "GCP: Resources & Services"
-  },
-  {
-    "id": "mtDevops.catalog.gcp_crf_ls",
-    "command": "gcp-crf-ls",
-    "description": "GCP: Cloud Run Functions - List functions",
     "category": "GCP: Resources & Services"
   },
   {
@@ -228,9 +210,21 @@
     "category": "System & Navigation Aliases"
   },
   {
+    "id": "mtDevops.catalog.tf_scan",
+    "command": "tf-scan",
+    "description": "Terraform: Scan local terraform directory (./terraform) with Checkov",
+    "category": "Terraform & Kubernetes Wrappers"
+  },
+  {
     "id": "mtDevops.catalog.tf",
     "command": "tf",
     "description": "Terraform: Core Execution",
+    "category": "Terraform Aliases"
+  },
+  {
+    "id": "mtDevops.catalog.tf_refresh",
+    "command": "tf-refresh",
+    "description": "Terraform: Refresh state without applying changes (Modern)",
     "category": "Terraform Aliases"
   },
   {
@@ -309,12 +303,6 @@
     "id": "mtDevops.catalog.tfpo",
     "command": "tfpo",
     "description": "Terraform: Generate a saved plan file (tfplan)",
-    "category": "Terraform Aliases"
-  },
-  {
-    "id": "mtDevops.catalog.tf_refresh",
-    "command": "tf-refresh",
-    "description": "Terraform: Refresh state without applying changes (Modern)",
     "category": "Terraform Aliases"
   },
   {
@@ -400,12 +388,6 @@
     "command": "tfy",
     "description": "Terraform: Shortcut alias for tf-yaml",
     "category": "Terraform Aliases"
-  },
-  {
-    "id": "mtDevops.catalog.tf_scan",
-    "command": "tf-scan",
-    "description": "Terraform: Scan local terraform directory (./terraform) with Checkov",
-    "category": "Terraform & Kubernetes Wrappers"
   },
   {
     "id": "mtDevops.catalog.git_clean_local",
@@ -570,48 +552,6 @@
     "category": "Configuration Management"
   },
   {
-    "id": "mtDevops.catalog.mt_setup_ai",
-    "command": "mt-setup-ai",
-    "description": "Config: Interactive AI Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
-    "id": "mtDevops.catalog.mt_setup_cicd",
-    "command": "mt-setup-cicd",
-    "description": "Config: Interactive CI/CD Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
-    "id": "mtDevops.catalog.mt_setup_docker",
-    "command": "mt-setup-docker",
-    "description": "Config: Interactive Docker Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
-    "id": "mtDevops.catalog.mt_setup_exports",
-    "command": "mt-setup-exports",
-    "description": "Config: Interactive Exports Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
-    "id": "mtDevops.catalog.mt_setup_git",
-    "command": "mt-setup-git",
-    "description": "Config: Interactive Git Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
-    "id": "mtDevops.catalog.mt_setup_paths",
-    "command": "mt-setup-paths",
-    "description": "Config: Interactive Paths Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
-    "id": "mtDevops.catalog.mt_setup_system",
-    "command": "mt-setup-system",
-    "description": "Config: Interactive System Setup Menu (deprecated alias)",
-    "category": "Configuration Management"
-  },
-  {
     "id": "mtDevops.catalog.mt_toggle_ai",
     "command": "mt-toggle-ai",
     "description": "Config: Toggle global AI prompt and workflow integration (true/false)",
@@ -663,6 +603,12 @@
     "id": "mtDevops.catalog.mt_wizard_exports",
     "command": "mt-wizard-exports",
     "description": "Config: Interactive Exports Setup Menu",
+    "category": "Configuration Management"
+  },
+  {
+    "id": "mtDevops.catalog.mt_wizard_gcp",
+    "command": "mt-wizard-gcp",
+    "description": "Config: Interactive GCP Setup Menu",
     "category": "Configuration Management"
   },
   {
@@ -756,6 +702,18 @@
     "category": "Container Orchestration (Kubernetes) Tools"
   },
   {
+    "id": "mtDevops.catalog.sh_fmt_all",
+    "command": "sh-fmt-all",
+    "description": "Dev: Shell - Format all shell scripts in current directory (recursive)",
+    "category": "Development & Build Tools"
+  },
+  {
+    "id": "mtDevops.catalog.docker_deploy",
+    "command": "docker-deploy",
+    "description": "Docker->Helm bridge: Run a locally-built image on whichever cluster is",
+    "category": "Docker -> Kubernetes/Helm/Minikube Bridge"
+  },
+  {
     "id": "mtDevops.catalog.docker_compose_inspect",
     "command": "docker-compose-inspect",
     "description": "Docker: List each Compose service's container_name, restart policy,",
@@ -783,6 +741,12 @@
     "id": "mtDevops.catalog.docker_group_stop",
     "command": "docker-group-stop",
     "description": "Docker: Stop every container in a single Compose project in place --",
+    "category": "Docker: Container Management Utilities"
+  },
+  {
+    "id": "mtDevops.catalog.docker_health",
+    "command": "docker-health",
+    "description": "Docker: Diagnose an unhealthy container -- its health status and failing",
     "category": "Docker: Container Management Utilities"
   },
   {
@@ -870,16 +834,22 @@
     "category": "Docker: Image Build, Versioning & Registry Push"
   },
   {
-    "id": "mtDevops.catalog.docker_deploy",
-    "command": "docker-deploy",
-    "description": "Docker->Helm bridge: Run a locally-built image on whichever cluster is",
-    "category": "Docker -> Kubernetes/Helm/Minikube Bridge"
-  },
-  {
     "id": "mtDevops.catalog.mt_blueprint",
     "command": "mt-blueprint",
     "description": "Framework: Scaffold a new repository using standardized DevOps blueprints",
     "category": "Framework: Repository Scaffolding from Blueprints"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_as_sa",
+    "command": "gcl-as-sa",
+    "description": "GCP: Run a command as a service account without touching the active gcloud",
+    "category": "GCP: Configuration & Authentication"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_auth_check",
+    "command": "gcl-auth-check",
+    "description": "GCP: Check whether the active gcloud account has a usable token. Unlike",
+    "category": "GCP: Configuration & Authentication"
   },
   {
     "id": "mtDevops.catalog.gcl_config",
@@ -930,9 +900,27 @@
     "category": "GCP: Configuration & Authentication"
   },
   {
+    "id": "mtDevops.catalog.gcl_login",
+    "command": "gcl-login",
+    "description": "GCP: Login to user & application default",
+    "category": "GCP: Configuration & Authentication"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_login_adc",
+    "command": "gcl-login-adc",
+    "description": "GCP: Login to application default only",
+    "category": "GCP: Configuration & Authentication"
+  },
+  {
     "id": "mtDevops.catalog.gcl_org_policies",
     "command": "gcl-org-policies",
     "description": "GCP: List org policies for a project",
+    "category": "GCP: Configuration & Authentication"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_set_project",
+    "command": "gcl-set-project",
+    "description": "GCP: Switch active project",
     "category": "GCP: Configuration & Authentication"
   },
   {
@@ -942,33 +930,21 @@
     "category": "GCP: Configuration & Authentication"
   },
   {
-    "id": "mtDevops.catalog.gcp_login",
-    "command": "gcp-login",
-    "description": "GCP: Login to user & application default",
-    "category": "GCP: Configuration & Authentication"
-  },
-  {
-    "id": "mtDevops.catalog.gcp_login_adc",
-    "command": "gcp-login-adc",
-    "description": "GCP: Login to application default only",
-    "category": "GCP: Configuration & Authentication"
-  },
-  {
-    "id": "mtDevops.catalog.gcp_set_project",
-    "command": "gcp-set-project",
-    "description": "GCP: Switch active project",
-    "category": "GCP: Configuration & Authentication"
-  },
-  {
     "id": "mtDevops.catalog.gcl_api_check",
     "command": "gcl-api-check",
     "description": "GCP: Check whether an API is enabled across one or more projects",
     "category": "GCP: Read-Only Cross-Project Reconnaissance"
   },
   {
+    "id": "mtDevops.catalog.gcl_crf_describe",
+    "command": "gcl-crf-describe",
+    "description": "GCP: Summarise a Cloud Run function (gen2) in one or more projects: state,",
+    "category": "GCP: Read-Only Cross-Project Reconnaissance"
+  },
+  {
     "id": "mtDevops.catalog.gcl_dataflow_describe",
     "command": "gcl-dataflow-describe",
-    "description": "GCP: Describe a single Dataflow job",
+    "description": "GCP: Describe a single Dataflow job, or -- without needing dataflow.jobs.get --",
     "category": "GCP: Read-Only Cross-Project Reconnaissance"
   },
   {
@@ -996,9 +972,21 @@
     "category": "GCP: Read-Only Cross-Project Reconnaissance"
   },
   {
+    "id": "mtDevops.catalog.gcl_pubsub_map",
+    "command": "gcl-pubsub-map",
+    "description": "GCP: Map Pub/Sub topics to their subscriptions across projects: delivery",
+    "category": "GCP: Read-Only Cross-Project Reconnaissance"
+  },
+  {
     "id": "mtDevops.catalog.gcl_redis_describe",
     "command": "gcl-redis-describe",
     "description": "GCP: Describe a single Memorystore Redis instance",
+    "category": "GCP: Read-Only Cross-Project Reconnaissance"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_run_compare",
+    "command": "gcl-run-compare",
+    "description": "GCP: Compare one Cloud Run service across projects (environments): image,",
     "category": "GCP: Read-Only Cross-Project Reconnaissance"
   },
   {
@@ -1006,6 +994,72 @@
     "command": "gcl-run-describe",
     "description": "GCP: Describe a single Cloud Run service",
     "category": "GCP: Read-Only Cross-Project Reconnaissance"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_scheduler",
+    "command": "gcl-scheduler",
+    "description": "GCP: List, describe, pause or resume Cloud Scheduler jobs across projects and",
+    "category": "GCP: Read-Only Cross-Project Reconnaissance"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_firestore",
+    "command": "gcl-firestore",
+    "description": "GCP: Read Firestore documents over REST (gcloud has no document reads).",
+    "category": "GCP: Read-Only Firestore Access"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_bq_query",
+    "command": "gcl-bq-query",
+    "description": "GCP: Run a read-only BigQuery query. Only a single SELECT/WITH statement",
+    "category": "GCP: Read-Only Inspection Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_gcs_summary",
+    "command": "gcl-gcs-summary",
+    "description": "GCP: Summarise a GCS location -- one line per immediate prefix with its",
+    "category": "GCP: Read-Only Inspection Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_run_log_summary",
+    "command": "gcl-run-log-summary",
+    "description": "GCP: Count Cloud Run log lines by message template. Numbers, IDs, UUIDs,",
+    "category": "GCP: Read-Only Inspection Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_wif_describe",
+    "command": "gcl-wif-describe",
+    "description": "GCP: Describe a Workload Identity Pool and list its providers. Read-only.",
+    "category": "GCP: Read-Only Inspection Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_audit_changes",
+    "command": "gcl-audit-changes",
+    "description": "GCP: List audit-log changes (who changed what) in projects over a time window.",
+    "category": "GCP: Read-Only Observability Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_logging_search",
+    "command": "gcl-logging-search",
+    "description": "GCP: Count where a text term appears in Cloud Logging across projects --",
+    "category": "GCP: Read-Only Observability Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_metric_read",
+    "command": "gcl-metric-read",
+    "description": "GCP: Read Cloud Monitoring time series for a metric over a time window (gcloud",
+    "category": "GCP: Read-Only Observability Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_monitoring_inventory",
+    "command": "gcl-monitoring-inventory",
+    "description": "GCP: Inventory of a project's monitoring setup: alert policies, dashboards,",
+    "category": "GCP: Read-Only Observability Wrappers"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_sku_price",
+    "command": "gcl-sku-price",
+    "description": "GCP: Look up Cloud Billing catalogue prices (list prices, not your",
+    "category": "GCP: Read-Only Observability Wrappers"
   },
   {
     "id": "mtDevops.catalog.bq_query",
@@ -1020,34 +1074,58 @@
     "category": "GCP: Resources & Services"
   },
   {
-    "id": "mtDevops.catalog.gcp_crf_logs",
-    "command": "gcp-crf-logs",
+    "id": "mtDevops.catalog.gcl_crf_logs",
+    "command": "gcl-crf-logs",
     "description": "GCP: Tail logs of a Cloud Run Function",
     "category": "GCP: Resources & Services"
   },
   {
-    "id": "mtDevops.catalog.gcp_gar_docker",
-    "command": "gcp-gar-docker",
+    "id": "mtDevops.catalog.gcl_crf_ls",
+    "command": "gcl-crf-ls",
+    "description": "GCP: Cloud Run Functions - List functions",
+    "category": "GCP: Resources & Services"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_gar_docker",
+    "command": "gcl-gar-docker",
     "description": "GCP: Configure Docker auth for Artifact Registry",
     "category": "GCP: Resources & Services"
   },
   {
-    "id": "mtDevops.catalog.gcp_get_secret",
-    "command": "gcp-get-secret",
+    "id": "mtDevops.catalog.gcl_get_secret",
+    "command": "gcl-get-secret",
     "description": "GCP: Read the latest payload of a secret",
     "category": "GCP: Resources & Services"
   },
   {
-    "id": "mtDevops.catalog.gcp_iam_show",
-    "command": "gcp-iam-show",
-    "description": "GCP: View IAM policy for a project",
+    "id": "mtDevops.catalog.gcl_iam_show",
+    "command": "gcl-iam-show",
+    "description": "GCP: View IAM policy for one or more projects, or the roles one member",
     "category": "GCP: Resources & Services"
   },
   {
-    "id": "mtDevops.catalog.gcp_ps_pull",
-    "command": "gcp-ps-pull",
+    "id": "mtDevops.catalog.gcl_ps_pull",
+    "command": "gcl-ps-pull",
     "description": "GCP: Pull and auto-ack one message from a Pub/Sub subscription",
     "category": "GCP: Resources & Services"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_sa_audit",
+    "command": "gcl-sa-audit",
+    "description": "GCP: Audit who can act as each service account and Cloud Run service.",
+    "category": "GCP: Service Account Trust Audit (read-only)"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_lb_tls_audit",
+    "command": "gcl-lb-tls-audit",
+    "description": "GCP: Report the certificates behind every HTTPS load balancer: expiry,",
+    "category": "GCP: VPC Network Dependency Inventory"
+  },
+  {
+    "id": "mtDevops.catalog.gcl_network_deps",
+    "command": "gcl-network-deps",
+    "description": "GCP: List everything in a project that still references a VPC network --",
+    "category": "GCP: VPC Network Dependency Inventory"
   },
   {
     "id": "mtDevops.catalog.mt_alias",
@@ -1095,6 +1173,12 @@
     "id": "mtDevops.catalog.google_fmt",
     "command": "google-fmt",
     "description": "Formats Python, Shell, and Java source according to Google Style Guides.",
+    "category": "Google Style Code Formatting"
+  },
+  {
+    "id": "mtDevops.catalog.ruff_check",
+    "command": "ruff-check",
+    "description": "Dev: Python - Lint and format-check with Ruff without modifying any file.",
     "category": "Google Style Code Formatting"
   },
   {
@@ -1158,6 +1242,12 @@
     "category": "Infrastructure as Code"
   },
   {
+    "id": "mtDevops.catalog.mt_conftest",
+    "command": "mt-conftest",
+    "description": "Conftest: Test files against OPA/Rego policies, or run the policies'",
+    "category": "Infrastructure: Conftest (OPA Policy Testing)"
+  },
+  {
     "id": "mtDevops.catalog.mt_copy",
     "command": "mt-copy",
     "description": "LLM: Copy a file or directory tree to clipboard with headers and extension filters",
@@ -1174,6 +1264,12 @@
     "command": "mt-export-cleanup",
     "description": "LLM: Safely remove stale mt-export output from EXPORT_DIR",
     "category": "LLM Context & Export Utilities"
+  },
+  {
+    "id": "mtDevops.catalog.mt_radar",
+    "command": "mt-radar",
+    "description": "System: Interactive AI-powered Repository Dashboard. An unfiltered",
+    "category": "MT Repo Radar - AI & Heuristic Metadata Dashboard"
   },
   {
     "id": "mtDevops.catalog.mk_addons",
@@ -1228,18 +1324,6 @@
     "command": "mk-tunnel",
     "description": "Minikube: Open a network tunnel so LoadBalancer-type services get a",
     "category": "Minikube (Local Kubernetes Cluster) Tools"
-  },
-  {
-    "id": "mtDevops.catalog.mt_hub",
-    "command": "mt-hub",
-    "description": "Repo Radar: Deprecated name for mt-radar, kept as a thin forwarding",
-    "category": "MT Repo Radar - AI & Heuristic Metadata Dashboard"
-  },
-  {
-    "id": "mtDevops.catalog.mt_radar",
-    "command": "mt-radar",
-    "description": "System: Interactive AI-powered Repository Dashboard. An unfiltered",
-    "category": "MT Repo Radar - AI & Heuristic Metadata Dashboard"
   },
   {
     "id": "mtDevops.catalog.mt",
@@ -1404,6 +1488,18 @@
     "category": "Private Aliases (local-only -- never synced to the framework repo)"
   },
   {
+    "id": "mtDevops.catalog.py_hermetic_run",
+    "command": "py-hermetic-run",
+    "description": "Dev: Python - Run an ad-hoc script or module with the repo's interpreter with",
+    "category": "Python Development Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.uv_pytest",
+    "command": "uv-pytest",
+    "description": "Dev: Python - Run a uv project's pytest suite with coverage from the",
+    "category": "Python Development Helpers"
+  },
+  {
     "id": "mtDevops.catalog.mt_add_bitbucket_secret",
     "command": "mt-add-bitbucket-secret",
     "description": "System: Interactively add or update your Bitbucket API token, paired",
@@ -1413,6 +1509,12 @@
     "id": "mtDevops.catalog.mt_add_claude_key",
     "command": "mt-add-claude-key",
     "description": "AI: Interactively add or update your Claude API key",
+    "category": "Secrets Management"
+  },
+  {
+    "id": "mtDevops.catalog.mt_add_confluence_secret",
+    "command": "mt-add-confluence-secret",
+    "description": "System: Interactively add or update your Confluence Cloud credentials: the",
     "category": "Secrets Management"
   },
   {
@@ -1440,12 +1542,6 @@
     "category": "Secrets Management"
   },
   {
-    "id": "mtDevops.catalog.mt_doctor",
-    "command": "mt-doctor",
-    "description": "System: Diagnostic health-check for the framework's environment --",
-    "category": "System Diagnostics (\"mt-doctor\")"
-  },
-  {
     "id": "mtDevops.catalog.bootstrap",
     "command": "bootstrap",
     "description": "System: Bootstrap missing dependencies (Debian/WSL via APT, macOS via Homebrew)",
@@ -1462,12 +1558,6 @@
     "command": "sys-update",
     "description": "System: Updates system packages (APT on Debian/WSL, Homebrew on macOS)",
     "category": "System & Environment Bootstrap"
-  },
-  {
-    "id": "mtDevops.catalog.mt_menu",
-    "command": "mt-menu",
-    "description": "System: Launch the interactive master router for the entire framework.",
-    "category": "System: Interactive Master Menu"
   },
   {
     "id": "mtDevops.catalog.clip",
@@ -1494,10 +1584,22 @@
     "category": "System & Navigation Aliases"
   },
   {
+    "id": "mtDevops.catalog.mt_doctor",
+    "command": "mt-doctor",
+    "description": "System: Diagnostic health-check for the framework's environment --",
+    "category": "System Diagnostics (\"mt-doctor\")"
+  },
+  {
     "id": "mtDevops.catalog.mt_uninstall",
     "command": "mt-uninstall",
     "description": "System: Completely remove the MT DevOps Framework from this machine --",
     "category": "System Uninstaller (\"mt-uninstall\")"
+  },
+  {
+    "id": "mtDevops.catalog.mt_menu",
+    "command": "mt-menu",
+    "description": "System: Launch the interactive master router for the entire framework.",
+    "category": "System: Interactive Master Menu"
   },
   {
     "id": "mtDevops.catalog.tf_ai_iam",
@@ -1506,10 +1608,10 @@
     "category": "Terraform & AI Integrations"
   },
   {
-    "id": "mtDevops.catalog.tf_iam",
-    "command": "tf-iam",
-    "description": "AI: Analyze Terraform codebase for IAM requirements and optionally generate script (Alias for tf-ai-iam)",
-    "category": "Terraform & AI Integrations"
+    "id": "mtDevops.catalog.terraform",
+    "command": "terraform",
+    "description": "Terraform: Core wrapper (preserves args)",
+    "category": "Terraform & Kubernetes Wrappers"
   },
   {
     "id": "mtDevops.catalog.tf_clean",
@@ -1530,10 +1632,10 @@
     "category": "Terraform Aliases"
   },
   {
-    "id": "mtDevops.catalog.terraform",
-    "command": "terraform",
-    "description": "Terraform: Core wrapper (preserves args)",
-    "category": "Terraform & Kubernetes Wrappers"
+    "id": "mtDevops.catalog.mt_http",
+    "command": "mt-http",
+    "description": "HTTP: Make an authenticated HTTP request with curl. Credentials are passed",
+    "category": "Utilities: Authenticated HTTP Client"
   },
   {
     "id": "mtDevops.catalog.mt_jobs",
@@ -1566,15 +1668,27 @@
     "category": "Utilities: Centralized Framework Logging"
   },
   {
+    "id": "mtDevops.catalog.mt_test_all",
+    "command": "mt-test-all",
+    "description": "Testing: Run the framework's full test suite -- bats (tests/bash/)",
+    "category": "Utilities: Framework Test Runner"
+  },
+  {
+    "id": "mtDevops.catalog.mt_html_check",
+    "command": "mt-html-check",
+    "description": "HTML: Validate a local HTML file for unbalanced tags and broken",
+    "category": "Utilities: HTML Structure Checker"
+  },
+  {
+    "id": "mtDevops.catalog.net_lan_devices",
+    "command": "net-lan-devices",
+    "description": "Network: List the devices on the local network -- the ARP/neighbour table",
+    "category": "Utilities: Local-Network Device Discovery"
+  },
+  {
     "id": "mtDevops.catalog.mt_http_server",
     "command": "mt-http-server",
     "description": "System: Host the current directory over a temporary HTTP server. Only",
-    "category": "Utilities: Temporary HTTP File Server"
-  },
-  {
-    "id": "mtDevops.catalog.mt_serve",
-    "command": "mt-serve",
-    "description": "Utilities: Host the current directory over a temporary HTTP server",
     "category": "Utilities: Temporary HTTP File Server"
   },
   {
@@ -1626,6 +1740,12 @@
     "category": "Version Control (Git) - Core Helpers"
   },
   {
+    "id": "mtDevops.catalog.git_diff_all",
+    "command": "git-diff-all",
+    "description": "Git: Show every uncommitted change (staged, unstaged and untracked files)",
+    "category": "Version Control (Git) - Core Helpers"
+  },
+  {
     "id": "mtDevops.catalog.git_new_feature",
     "command": "git-new-feature",
     "description": "Git: Create and checkout a new feature branch",
@@ -1652,7 +1772,13 @@
   {
     "id": "mtDevops.catalog.git_raise_pr",
     "command": "git-raise-pr",
-    "description": "Git: Push current branch and raise a Pull Request (GitHub/GitLab/Bitbucket)",
+    "description": "Git: Push current branch and raise a Pull Request (GitHub/GitLab/Bitbucket).",
+    "category": "Version Control (Git) - Core Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.git_review_prs",
+    "command": "git-review-prs",
+    "description": "Git: List the open pull requests for the current repo, or show the",
     "category": "Version Control (Git) - Core Helpers"
   },
   {
@@ -1674,6 +1800,12 @@
     "category": "Version Control (Git) - Core Helpers"
   },
   {
+    "id": "mtDevops.catalog.mt_grep_repos",
+    "command": "mt-grep-repos",
+    "description": "Git: Search file contents and/or file names across every local repo",
+    "category": "Version Control (Git) - Core Helpers"
+  },
+  {
     "id": "mtDevops.catalog.mt_repos",
     "command": "mt-repos",
     "description": "Git: Scan VCS root and list all local repositories, optionally",
@@ -1684,6 +1816,12 @@
     "command": "mt-repos-run",
     "description": "Git: Run a git subcommand across every repo matching mt-repos' own",
     "category": "Version Control (Git) - Core Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.git_publish_check",
+    "command": "git-publish-check",
+    "description": "Git: Check a repository's whole history before it is made public --",
+    "category": "Version Control (Git) - Pre-Publication Check"
   },
   {
     "id": "mtDevops.catalog.mt_download_release",
@@ -1726,6 +1864,72 @@
     "command": "git-remote-show",
     "description": "Git: Show a file's content as of a specific ref without checking that",
     "category": "Version Control (Git) - Remote-Ref Inspection"
+  },
+  {
+    "id": "mtDevops.catalog.mt_branch_audit",
+    "command": "mt-branch-audit",
+    "description": "Git: Audit branches with retired names (master, develop, qa, ...) across",
+    "category": "Version Control (Git) - Retired-Branch Audit"
+  },
+  {
+    "id": "mtDevops.catalog.bb_pr",
+    "command": "bb-pr",
+    "description": "Bitbucket: List a repository's pull requests, show one pull request's",
+    "category": "Version Control: Bitbucket Cloud API Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.bb_deployments",
+    "command": "bb-deployments",
+    "description": "Bitbucket: Show deployment history -- the latest deployment of every",
+    "category": "Version Control: Bitbucket Pipelines, Environments and Variables"
+  },
+  {
+    "id": "mtDevops.catalog.bb_env",
+    "command": "bb-env",
+    "description": "Bitbucket: List or create deployment environments",
+    "category": "Version Control: Bitbucket Pipelines, Environments and Variables"
+  },
+  {
+    "id": "mtDevops.catalog.bb_pipeline_run",
+    "command": "bb-pipeline-run",
+    "description": "Bitbucket: Trigger a pipeline on a branch or commit -- the default pipeline",
+    "category": "Version Control: Bitbucket Pipelines, Environments and Variables"
+  },
+  {
+    "id": "mtDevops.catalog.bb_pipelines",
+    "command": "bb-pipelines",
+    "description": "Bitbucket: List recent pipeline runs, show a run's steps, or print a",
+    "category": "Version Control: Bitbucket Pipelines, Environments and Variables"
+  },
+  {
+    "id": "mtDevops.catalog.bb_var",
+    "command": "bb-var",
+    "description": "Bitbucket: List or add pipeline variables, repository-wide or per environment.",
+    "category": "Version Control: Bitbucket Pipelines, Environments and Variables"
+  },
+  {
+    "id": "mtDevops.catalog.conf_folder",
+    "command": "conf-folder",
+    "description": "Confluence: List a folder's direct children (pages, folders, ...)",
+    "category": "Version Control: Confluence Cloud Read and Write Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.conf_get",
+    "command": "conf-get",
+    "description": "Confluence: Read a page as plain text (or raw storage-format HTML)",
+    "category": "Version Control: Confluence Cloud Read and Write Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.conf_put",
+    "command": "conf-put",
+    "description": "Confluence: Replace a page's body (storage-format XHTML) with a new version,",
+    "category": "Version Control: Confluence Cloud Read and Write Helpers"
+  },
+  {
+    "id": "mtDevops.catalog.conf_search",
+    "command": "conf-search",
+    "description": "Confluence: Search with a text term or a raw CQL query",
+    "category": "Version Control: Confluence Cloud Read and Write Helpers"
   },
   {
     "id": "mtDevops.catalog.mt_suggest",
